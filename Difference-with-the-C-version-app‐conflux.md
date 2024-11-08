@@ -20,6 +20,6 @@ get_app_info 命名返回数据的第一个 byte 为 flag 数据, 之前只用�
 
 get_app_info, get_public_key 命令的传参和数据返回格式均与原版保持一致
 
-1. 本 App APDU 文档: https://github.com/Conflux-Chain/app-conflux/blob/develop/docs/COMMANDS.md
-2. 原始(C)版本 APDU 文档: https://github.com/Conflux-Chain/ledger-app-conflux/blob/master/doc/COMMANDS.md
+1. 本 App APDU Command API: https://github.com/Conflux-Chain/app-conflux/blob/develop/docs/COMMANDS.md
+2. 原始(C)版本 APDU Command API: https://github.com/Conflux-Chain/ledger-app-conflux/blob/master/doc/COMMANDS.md
 
