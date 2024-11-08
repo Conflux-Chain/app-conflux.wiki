@@ -1,6 +1,6 @@
 本项目是使用 Rust 开发的全新 Conflux Ledger Device App, 相较于 [C 版本的](https://github.com/Conflux-Chain/ledger-app-conflux) 除了支持 Conflux 1559 升级之外, 也增加了对 Ledger Stax, Flex 设备的支持.
 
-除此之外本 App 的 APDU 数据传输格式相较于之前版本有一点变化.
+需要注意的是新版 App 的 APDU 数据传输格式相较于之前版本有一点变化.
 
 ## sign_tx 命令的请求数据传输方式:
 
@@ -10,7 +10,16 @@
 
 具体格式文档和例子, 可[参考这里](https://github.com/Conflux-Chain/app-conflux/blob/develop/docs/COMMANDS.md#sign_tx)
 
+返回数据的格式保持一致
+
 ## 如何区分是新版 App 还是 原版 App
 
 get_app_info 命名返回数据的第一个 byte 为 flag 数据, 之前只用了两位 `b000000YX` 现在新增一位 `b00000NYX` 其中 N 用来与原版 app 进行区分, 1 表示为新版 app, 0 为原版.
+
+## 其他
+
+get_app_info, get_public_key 命令的传参和数据返回格式均与原版保持一致
+
+1. 本 App APDU 文档: https://github.com/Conflux-Chain/app-conflux/blob/develop/docs/COMMANDS.md
+2. 原始(C)版本 APDU 文档: https://github.com/Conflux-Chain/ledger-app-conflux/blob/master/doc/COMMANDS.md
 
